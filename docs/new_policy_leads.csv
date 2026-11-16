@@ -1,6 +1,6 @@
 ﻿name,homepage,policy_url,triage,evidence_excerpt,error
-Google Cloud Platform,https://cloud.google.com/,,manual_review_required,,RuntimeError: Document too large; ignored
-Koyeb,https://www.koyeb.com/,https://www.koyeb.com/docs/legal/terms,no_explicit_mining_permission_found,,
-render.com,https://render.com/,https://render.com/terms,no_explicit_mining_permission_found,,
 Workers,https://developers.cloudflare.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
-Deno Deploy,https://deno.com/,https://docs.deno.com/deploy/privacy_policy/,no_explicit_mining_permission_found,,
+DigitalOcean,https://www.digitalocean.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Google Colab,https://colab.research.google.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Kaggle,https://www.kaggle.com/,,no_homepage_policy_link,,
+Microsoft Azure,https://azure.microsoft.com/,,no_homepage_policy_link,,
