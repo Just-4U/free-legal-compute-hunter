@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-11-23 20:07 UTC",
-  "catalog_discovered_candidates": 162,
+  "generated_utc": "2026-11-30 21:20 UTC",
+  "catalog_discovered_candidates": 164,
   "manually_reviewed_records": 18,
   "free_mining_permissions_confirmed": 0,
   "public_policy_checks_attempted": 12,
@@ -11,7 +11,7 @@
     {
       "name": "free-for-dev",
       "status": "ok",
-      "entries": 99
+      "entries": 100
     },
     {
       "name": "free-services",
@@ -21,7 +21,7 @@
     {
       "name": "hub-cloud-vps",
       "status": "ok",
-      "entries": 10
+      "entries": 11
     },
     {
       "name": "hub-app-hosting",

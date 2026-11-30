@@ -30,6 +30,7 @@ RunPod,Free notebook / GPU directories,https://www.runpod.io,https://raw.githubu
 Saturn Cloud,Free notebook / GPU directories,https://saturncloud.io,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 Upstash Box Free,Free Tier Hub / cloud-vps,https://upstash.com/pricing/box,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,1,high,unverified
 Vast.ai,Free notebook / GPU directories,https://vast.ai,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
+Vyce Cloud,Free Tier Hub / cloud-vps,https://vyce.cloud/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,1,high,unverified
 Amazon Web Services,Major Cloud Providers,https://aws.amazon.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 Google Cloud Platform,Major Cloud Providers,https://cloud.google.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 Koyeb,Web Hosting,https://www.koyeb.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
@@ -72,6 +73,7 @@ boomurl,Web Hosting,https://boomurl.com,https://raw.githubusercontent.com/ripien
 Botkeep Free,Free Tier Hub / app-hosting,https://botkeep.cloud/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 Bubble,Web Hosting,https://bubble.io/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Buildkite,CI and CD,https://buildkite.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
+BuildPulse,CI and CD,https://buildpulse.io/products/runners,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Bundar Free Deployment Control Plane,Free Tier Hub / app-hosting,https://bundar.dev/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 Byet Host Free Web Hosting,Free Tier Hub / app-hosting,https://byet.host/free-hosting,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 bytebase.com,CI and CD,https://www.bytebase.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified

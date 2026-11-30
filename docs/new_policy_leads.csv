@@ -1,6 +1,6 @@
 ﻿name,homepage,policy_url,triage,evidence_excerpt,error
-appwrite,https://appwrite.io/,,manual_review_required,,PermissionError: Blocked by robots.txt
-Awardspace.com,https://www.awardspace.com/,https://www.awardspace.com/terms-of-services/,no_explicit_mining_permission_found,,
-Cloudflare,https://www.cloudflare.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
-Deno Deploy,https://deno.com/,https://docs.deno.com/deploy/privacy_policy/,no_explicit_mining_permission_found,,
 Deplexo,https://deplexo.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Netlify,https://www.netlify.com/,,no_homepage_policy_link,,
+Northflank,https://northflank.com/,https://northflank.com/legal/terms,no_explicit_mining_permission_found,,
+pythonanywhere.com,https://www.pythonanywhere.com/,https://www.pythonanywhere.com/terms/,no_explicit_mining_permission_found,,
+Scaleway Serverless Functions Free Tier,https://www.scaleway.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
