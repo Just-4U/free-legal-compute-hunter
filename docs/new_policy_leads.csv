@@ -1,6 +1,6 @@
 ﻿name,homepage,policy_url,triage,evidence_excerpt,error
-Deplexo,https://deplexo.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
-Netlify,https://www.netlify.com/,,no_homepage_policy_link,,
-Northflank,https://northflank.com/,https://northflank.com/legal/terms,no_explicit_mining_permission_found,,
-pythonanywhere.com,https://www.pythonanywhere.com/,https://www.pythonanywhere.com/terms/,no_explicit_mining_permission_found,,
 Scaleway Serverless Functions Free Tier,https://www.scaleway.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Uppcoder,https://portal.uppcoder.com/,https://portal.uppcoder.com/terms,no_explicit_mining_permission_found,,
+velixir,https://velixir.net/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Vercel,https://vercel.com/,https://vercel.com/legal/privacy-notice,no_explicit_mining_permission_found,,
+Zoho,https://www.zoho.com/,,manual_review_required,,PermissionError: Blocked by robots.txt

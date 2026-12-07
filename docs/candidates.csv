@@ -3,7 +3,7 @@ Modal,IaaS,https://modal.com,https://raw.githubusercontent.com/ripienaar/free-fo
 Google Compute Engine Free Tier,Free Tier Hub / cloud-vps,https://docs.cloud.google.com/free/docs/free-cloud-features,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,2,high,unverified
 InstaBox,IaaS,https://instabox.sh/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,high,unverified
 Lightning AI,🖥️ Notebooks & Compute,https://lightning.ai/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,2,high,unverified
-Prisma Compute,☁️ Hosting,https://www.prisma.io/compute,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,2,high,unverified
+Prisma Compute,☁️ Hosting,https://www.prisma.io/pricing,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,2,high,unverified
 4EVERLAND,IaaS,https://www.4everland.org/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,high,unverified
 Amazon SageMaker Studio Lab,Free notebook / GPU directories,https://studiolab.sagemaker.aws,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 AWS Free Plan,Free Tier Hub / cloud-vps,https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-FAQ.html,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,1,high,unverified
@@ -29,13 +29,14 @@ Replit,Free notebook / GPU directories,https://replit.com,https://raw.githubuser
 RunPod,Free notebook / GPU directories,https://www.runpod.io,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 Saturn Cloud,Free notebook / GPU directories,https://saturncloud.io,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 Upstash Box Free,Free Tier Hub / cloud-vps,https://upstash.com/pricing/box,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,1,high,unverified
+Val Town,Free notebook / GPU directories,https://www.val.town,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 Vast.ai,Free notebook / GPU directories,https://vast.ai,https://raw.githubusercontent.com/dhaulagani/awesome-free-cloud-notebooks/main/README.md,1,high,unverified
 Vyce Cloud,Free Tier Hub / cloud-vps,https://vyce.cloud/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/cloud-vps.md,1,high,unverified
+Workers,Major Cloud Providers,https://developers.cloudflare.com/workers/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,6,normal,unverified
 Amazon Web Services,Major Cloud Providers,https://aws.amazon.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 Google Cloud Platform,Major Cloud Providers,https://cloud.google.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 Koyeb,Web Hosting,https://www.koyeb.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 render.com,Web Hosting,https://render.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
-Workers,Major Cloud Providers,https://developers.cloudflare.com/workers/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,4,normal,unverified
 DigitalOcean,Web Hosting,https://www.digitalocean.com/pricing,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,3,normal,unverified
 Google Colab,Major Cloud Providers,https://colab.research.google.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,3,normal,unverified
 Kaggle,Major Cloud Providers,https://www.kaggle.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,3,normal,unverified
@@ -50,7 +51,6 @@ Northflank,PaaS,https://northflank.com,https://raw.githubusercontent.com/ripiena
 pythonanywhere.com,PaaS,https://www.pythonanywhere.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,normal,unverified
 Scaleway Serverless Functions Free Tier,Free Tier Hub / serverless,https://www.scaleway.com/en/pricing/serverless/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/serverless.md,2,normal,unverified
 Uppcoder,PaaS,https://portal.uppcoder.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,normal,unverified
-Val Town Free,Free Tier Hub / app-hosting,https://www.val.town/pricing,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,2,normal,unverified
 velixir,PaaS,https://velixir.net/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,normal,unverified
 Vercel,Web Hosting,https://vercel.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,normal,unverified
 Zoho,Major Cloud Providers,https://www.zoho.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,2,normal,unverified
@@ -84,8 +84,6 @@ CircleCI,CI and CD,https://circleci.com/,https://raw.githubusercontent.com/ripie
 cirun.io,CI and CD,https://cirun.io,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Clever Cloud,PaaS,https://clever.cloud,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Cloady Free,Free Tier Hub / app-hosting,https://cloady.com/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
-Cloudflare Pages,☁️ Hosting,https://pages.cloudflare.com/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
-Cloudflare Workers,☁️ Hosting,https://workers.cloudflare.com/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 codemagic.io,CI and CD,https://codemagic.io/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 codenameone.com,PaaS,https://www.codenameone.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Cohesivity,PaaS,https://cohesivity.ai,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
@@ -104,7 +102,7 @@ Fermyon Cloud Starter Free,Free Tier Hub / app-hosting,https://www.fermyon.com/p
 Fly.io,☁️ Hosting,https://fly.io/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 FreeFlarum,Web Hosting,https://freeflarum.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 gigalixir.com,PaaS,https://gigalixir.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
-GitHub Pages,☁️ Hosting,https://pages.github.com/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
+GitHub Pages,☁️ Hosting,https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 GitLab,Code Hosting,https://gitlab.com/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 GitLab Container Registry,Containers,https://docs.gitlab.com/ee/user/packages/container_registry/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 GoogieHost Free Web Hosting,Free Tier Hub / app-hosting,https://googiehost.com/freehosting,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
@@ -135,7 +133,7 @@ pipedream.com,PaaS,https://pipedream.com,https://raw.githubusercontent.com/ripie
 ProFreeHost Free PHP Web Hosting,Free Tier Hub / app-hosting,https://profreehost.com/,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 Qoddi,Web Hosting,https://qoddi.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 quay.io,Docker Related,https://quay.io/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
-Railway,☁️ Hosting,https://railway.com/,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
+Railway,☁️ Hosting,https://railway.com/pricing,https://raw.githubusercontent.com/dereknguyen269/free-services/main/README.md,1,normal,unverified
 Railway Free,Free Tier Hub / app-hosting,https://docs.railway.com/pricing/free-trial,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 Ravion,PaaS,https://www.ravion.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 readthedocs.com,Web Hosting,https://readthedocs.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
@@ -160,6 +158,7 @@ tilda.cc,Web Hosting,https://tilda.cc/,https://raw.githubusercontent.com/ripiena
 Trigger.dev,CI and CD,https://trigger.dev,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 ttl.sh,Docker Related,https://ttl.sh/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 Twilio Serverless Functions Monthly Free Invocations,Free Tier Hub / serverless,https://www.twilio.com/en-us/serverless/pricing,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/serverless.md,1,normal,unverified
+Val Town Free (Existing Users Only),Free Tier Hub / app-hosting,https://docs.val.town/migration,https://raw.githubusercontent.com/ePlus-DEV/free-tier-hub/main/docs/app-hosting.md,1,normal,unverified
 Versoly,Web Hosting,https://versoly.com/,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 WunderGraph,PaaS,https://cloud.wundergraph.com,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
 YepCode,PaaS,https://yepcode.io,https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md,1,normal,unverified
