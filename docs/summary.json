@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-07 21:48 UTC",
-  "catalog_discovered_candidates": 163,
+  "generated_utc": "2026-12-15 04:59 UTC",
+  "catalog_discovered_candidates": 164,
   "manually_reviewed_records": 18,
   "free_mining_permissions_confirmed": 0,
   "public_policy_checks_attempted": 12,
@@ -11,7 +11,7 @@
     {
       "name": "free-for-dev",
       "status": "ok",
-      "entries": 100
+      "entries": 101
     },
     {
       "name": "free-services",
