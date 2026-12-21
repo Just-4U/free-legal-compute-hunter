@@ -9,5 +9,5 @@ Nebrix Sandbox,https://nebrixcloud.io/terms,no_explicit_mining_permission_found,
 Nebrix Test Machine,https://nebrixcloud.io/terms,no_explicit_mining_permission_found,,
 Koyeb Free,https://www.koyeb.com/docs,no_explicit_mining_permission_found,,
 Hugging Face Spaces,https://huggingface.co/docs/hub/spaces-overview,no_explicit_mining_permission_found,,
-Cloudflare Workers,https://developers.cloudflare.com/workers/platform/pricing/,unavailable_requires_manual_review,,PermissionError: Blocked by robots.txt
-Vercel Hobby,https://vercel.com/docs/plans/hobby,unavailable_requires_manual_review,,RuntimeError: Document too large; ignored
+Cloudflare Workers,https://developers.cloudflare.com/workers/platform/pricing/,no_explicit_mining_permission_found,,
+Vercel Hobby,https://vercel.com/docs/plans/hobby,no_explicit_mining_permission_found,,
