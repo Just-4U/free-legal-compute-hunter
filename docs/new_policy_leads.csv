@@ -1,6 +1,6 @@
 ﻿name,homepage,policy_url,triage,evidence_excerpt,error
-AeonFree Free PHP Web Hosting,https://aeonfree.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
-Alwaysdata,https://www.alwaysdata.com/,https://www.alwaysdata.com/fr/mentions-legales/,no_explicit_mining_permission_found,,
-ampt.dev,https://getampt.com/,https://getampt.com/legal/terms-of-service,no_explicit_mining_permission_found,,
-anvil.works,https://anvil.works/,https://anvil.works/terms-of-service,no_explicit_mining_permission_found,,
 Apache Tomcat Open Source,https://tomcat.apache.org/,https://tomcat.apache.org/legal.html,no_explicit_mining_permission_found,,
+appcircle.io,https://appcircle.io/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Appish,https://appi.sh/,,manual_review_required,,PermissionError: Blocked by robots.txt
+appveyor.com,https://www.appveyor.com/,,manual_review_required,,PermissionError: Blocked by robots.txt
+Atlassian Forge Monthly Free Allowance,https://developer.atlassian.com/,https://developer.atlassian.com/platform/marketplace/atlassian-developer-terms/,manual_review_required,,RuntimeError: Document too large; ignored
